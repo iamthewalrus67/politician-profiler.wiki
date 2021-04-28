@@ -45,5 +45,5 @@
 ==Приклади реалізації ADT==
 [https://github.com/iamthewalrus67/politician-profiler/blob/master/examples/adt_example.py]
 ----
-==UML діаграма використаної структури даних==
-[[https://github.com/iamthewalrus67/politician-profiler/blob/master/images/dictionary_diagram.png]]
+==UML діаграма використаної структури даних та абстрактних типів даних==
+[[https://github.com/iamthewalrus67/politician-profiler/blob/master/images/adt_diagram.png]]
