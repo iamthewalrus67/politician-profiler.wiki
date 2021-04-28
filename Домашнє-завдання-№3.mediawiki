@@ -42,5 +42,8 @@
 Кількість об’єктів, генерованих кожним із методів (твітів, новин, підписників тощо), задається цілочисельною змінною і може бути змінена розробниками (для Article ADT, наприклад, це 4, що означає, що в сформованому профілі буде розміщено 4 останні новини).
 
 ----
+==Приклади реалізації ADT==
+[https://github.com/iamthewalrus67/politician-profiler/blob/master/examples/adt_example.py]
+----
 ==UML діаграма використаної структури даних==
 [[https://github.com/iamthewalrus67/politician-profiler/blob/master/images/dictionary_diagram.png]]
